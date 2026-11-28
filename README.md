@@ -113,19 +113,19 @@ try {
 </details>
 
 ## 技術構成
-- @eslint-react/eslint-plugin@5.30.2
+- @eslint-react/eslint-plugin@5.30.7
 - @eslint/js@10.0.1
 - @tailwindcss/vite@4.3.5
 - @types/react-dom@19.3.0
-- @types/react@19.3.0
+- @types/react@19.3.3
 - @vitejs/plugin-react@6.3.0
 - eslint-plugin-react-hooks@7.1.1
-- eslint-plugin-react-refresh@0.5.7
-- eslint@10.15.0
+- eslint-plugin-react-refresh@0.5.8
+- eslint@10.16.0
 - globals@17.14.0
 - react-dom@19.3.1
 - react@19.3.1
 - tailwindcss@4.3.5
-- typescript-eslint@8.72.2
+- typescript-eslint@8.74.0
 - typescript@6.0.3
-- vite@8.3.8
+- vite@8.4.0
